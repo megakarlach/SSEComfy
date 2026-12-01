@@ -8,6 +8,6 @@ SSEComfy has slightly more features than the original SSE Launcher, here are the
 * DLC list clearing
 * Open save/storage location when right click on the game.
 
-Please note that all issues will be ignored as SSEComfy was not updated for very long time, and I don't know much about coding so bugs related to SSEComfy will likely be not fixed. For other-SSE related bugs, please report it on [https://cs.rin.ru/forum/viewtopic.php?f=29&t=62935](cs.rin.ru) website.
+Bugs & issues related to SSE or the SSEComfy launcher should be reported somewhere else (like in [cs.rin.ru](https://cs.rin.ru/forum/viewtopic.php?f=29&t=62935)), as this repo exist just for archiving (or providing mirrors for) SSE & SEE Launcher & SSEComfy Launcher.
 
 Decomplied/source code for the SSEcomfy can be found here: https://github.com/MAXBURAOT/SmartSteamEmu
